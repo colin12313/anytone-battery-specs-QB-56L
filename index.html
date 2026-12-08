@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>AnyTone QB-56L | Battery Specifications & Safety Information</title>
+    <title>AnyTone QB-56L | Battery Information (EU 2023/1542)</title>
     <style>
         :root {
             --bg-canvas: #f8fafc;
@@ -85,9 +85,10 @@
         }
 
         .header p {
-            font-size: 13.5px;
+            font-size: 14px;
             color: var(--text-muted);
             margin: 0;
+            font-weight: 500;
         }
 
         /* 主卡片容器 */
@@ -101,7 +102,7 @@
             box-shadow: 0 14px 32px -12px rgba(15, 23, 42, 0.06);
         }
 
-        /* 核心三项电芯参数高亮区 */
+        /* 核心三项指标高亮区 */
         .kpi-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -161,44 +162,59 @@
         }
 
         .spec-list td {
-            padding: 11px 4px;
+            padding: 12px 4px;
             font-size: 13.5px;
-            line-height: 1.45;
+            line-height: 1.5;
             vertical-align: top;
         }
 
         .spec-name {
             color: var(--text-muted);
             font-weight: 500;
-            width: 44%;
+            width: 42%;
         }
 
         .spec-val {
             color: var(--text-main);
             font-weight: 600;
             text-align: right;
-            width: 56%;
+            width: 58%;
         }
 
-        /* 合规认证标章区 */
-        .compliance-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-bottom: 22px;
+        /* 工厂与地址信息块（优化长地址在手机端的阅读排版） */
+        .factory-box {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-light);
+            border-radius: 14px;
+            padding: 14px 16px;
+            margin-bottom: 20px;
         }
 
-        .comp-pill {
+        .factory-item {
+            margin-bottom: 10px;
+        }
+
+        .factory-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .factory-label {
             font-size: 11.5px;
-            font-weight: 700;
-            color: #334155;
-            background-color: #f1f5f9;
-            padding: 6px 11px;
-            border-radius: 8px;
-            border: 1px solid #e2e8f0;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            margin-bottom: 3px;
         }
 
-        /* 安全警告提示框 */
+        .factory-text {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--text-main);
+            line-height: 1.45;
+        }
+
+        /* 安全与灭火提示框 */
         .safety-box {
             background-color: var(--amber-bg);
             border: 1px solid var(--amber-border);
@@ -227,11 +243,10 @@
 <body>
 
     <div class="header">
-        <!-- 仓库中上传 logo.png 后自动显示；未上传时自动隐藏不留破图 -->
         <img src="logo.png" alt="AnyTone Logo" class="brand-logo" onerror="this.style.display='none'">
-        <div><span class="badge-verified">Official Battery Specification</span></div>
+        <div><span class="badge-verified">Standard: EU 2023/1542</span></div>
         <h1>Model: QB-56L</h1>
-        <p>Rechargeable Li-ion Battery Pack (2INP6/40/63)</p>
+        <p>Portable Lithium-Ion Battery</p>
     </div>
 
     <div class="spec-card">
@@ -243,89 +258,76 @@
             </div>
             <div class="kpi-box">
                 <div class="kpi-value">1800mAh</div>
-                <div class="kpi-label">Rated Capacity</div>
+                <div class="kpi-label">Capacity</div>
             </div>
             <div class="kpi-box">
-                <div class="kpi-value">13.32Wh</div>
-                <div class="kpi-label">Rated Energy</div>
+                <div class="kpi-value">86.39g</div>
+                <div class="kpi-label">Weight</div>
             </div>
         </div>
 
-        <h2 class="section-title">Technical Parameters</h2>
+        <h2 class="section-title">Battery Specifications</h2>
         <table class="spec-list">
             <tr>
-                <td class="spec-name">Battery Model</td>
+                <td class="spec-name">Model</td>
                 <td class="spec-val">QB-56L</td>
             </tr>
             <tr>
-                <td class="spec-name">Battery Chemistry</td>
-                <td class="spec-val">Lithium-ion (Li-ion, 2S1P)</td>
+                <td class="spec-name">Category</td>
+                <td class="spec-val">Portable Lithium-Ion Battery</td>
             </tr>
             <tr>
-                <td class="spec-name">IEC Designation</td>
-                <td class="spec-val">2INP6/40/63</td>
+                <td class="spec-name">Chemistry</td>
+                <td class="spec-val">LiCoO2</td>
             </tr>
             <tr>
-                <td class="spec-name">Nominal Voltage</td>
-                <td class="spec-val">7.4V DC</td>
+                <td class="spec-name">Nominal Voltage (V)</td>
+                <td class="spec-val">7.4V</td>
             </tr>
             <tr>
-                <td class="spec-name">Rated Capacity & Energy</td>
-                <td class="spec-val">1800mAh / 13.32Wh</td>
+                <td class="spec-name">Capacity (mAh)</td>
+                <td class="spec-val">1800mAh</td>
             </tr>
             <tr>
-                <td class="spec-name">Charging Limit Voltage</td>
-                <td class="spec-val">8.4V DC</td>
+                <td class="spec-name">Weight (g)</td>
+                <td class="spec-val">86.39g</td>
             </tr>
             <tr>
-                <td class="spec-name">Discharge Cut-off Voltage</td>
-                <td class="spec-val">6.0V DC</td>
+                <td class="spec-name">Standards</td>
+                <td class="spec-val">EU 2023/1542</td>
             </tr>
             <tr>
-                <td class="spec-name">Standard / Max Current</td>
-                <td class="spec-val">360mA / 900mA</td>
+                <td class="spec-name">Critical Raw Materials</td>
+                <td class="spec-val">LiCoO2, Graphite, Copper, Lithium, Aluminum, Nickel</td>
             </tr>
             <tr>
-                <td class="spec-name">Charging Temperature</td>
-                <td class="spec-val">0°C to +60°C</td>
-            </tr>
-            <tr>
-                <td class="spec-name">Dimensions & Weight</td>
-                <td class="spec-val">95.8 × 53.2 × 15.4 mm (~87g)</td>
-            </tr>
-            <tr>
-                <td class="spec-name">Compatible Models</td>
-                <td class="spec-val">AnyTone AT-D168 / AT-D168UV</td>
-            </tr>
-            <tr>
-                <td class="spec-name">Manufacturer</td>
-                <td class="spec-val">Quanzhou Qixiang Electron Science & Technology Co., Ltd.</td>
-            </tr>
-            <tr>
-                <td class="spec-name">Origin</td>
-                <td class="spec-val">Made in China</td>
+                <td class="spec-name">Extinguishing Agent</td>
+                <td class="spec-val">Water-based fire extinguisher</td>
             </tr>
         </table>
 
-        <h2 class="section-title">Safety & Compliance</h2>
-        <div class="compliance-tags">
-            <span class="comp-pill">IEC 62133-2:2017</span>
-            <span class="comp-pill">EN 62133-2</span>
-            <span class="comp-pill">CE Compliant</span>
-            <span class="comp-pill">Li-ion Recycling</span>
+        <h2 class="section-title">Manufacturer Information</h2>
+        <div class="factory-box">
+            <div class="factory-item">
+                <div class="factory-label">Factory</div>
+                <div class="factory-text">Qixiang Electron Science & Technology Co., Ltd.</div>
+            </div>
+            <div class="factory-item">
+                <div class="factory-label">Factory Address</div>
+                <div class="factory-text">Qixiang Building, Tangxi Industrial Zone, Luojiang District, Quanzhou 362011, Fujian, China</div>
+            </div>
         </div>
 
         <div class="safety-box">
-            <strong>⚠️ Safety Precautions</strong>
-            • Do not short-circuit the battery terminals.<br>
-            • Do not squeeze, puncture, disassemble, or break the battery pack.<br>
-            • Use only the specified AnyTone charger within 0°C to +60°C.<br>
-            • Do not dispose of in fire or expose to excessive heat.
+            <strong>⚠️ Fire & Safety Notice</strong>
+            • Recommended Extinguishing Agent: <strong>Water-based fire extinguisher</strong>.<br>
+            • Do not short-circuit, crush, puncture, or disassemble the battery pack.<br>
+            • Do not expose to fire or excessive heat.
         </div>
     </div>
 
     <div class="footer">
-        Report Ref: AGC01284240708TA01<br>
+        Compliant with Regulation (EU) 2023/1542<br>
         &copy; 2026 AnyTone Official. All Rights Reserved.
     </div>
 
